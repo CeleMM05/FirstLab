@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Super Game Counter</string>
+    <string name="default_username">Jugador</string>
+    <string name="enter_username">Introduce tu nombre de usuario</string>
+    <string name="play_button">Jugar</string>
+    <string name="hello_user">Hola %1$s!</string>
+    <string name="score_label">Puntuación</string>
+    <string name="level_label">Nivel</string>
+    <string name="increase_score">Aumentar puntuación</string>
+    <string name="decrease_score">Disminuir puntuación</string>
+    <string name="end_game">Finalizar juego</string>
+    <string name="level10_congrats">¡Felicidades, alcanzaste el nivel 10!</string>
+    <string name="end_button_message">Juego terminado. Pulsa el botón para volver a empezar.</string>
+    <string name="send_data_button">Enviar datos...</string>
+</resources>
+
